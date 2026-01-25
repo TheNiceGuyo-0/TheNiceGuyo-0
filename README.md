@@ -17,46 +17,85 @@ I build practical systems that turn data into insight from data collection and p
 
 ### Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="28"/> Python &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=javascript" height="28"/> JavaScript &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql" height="28"/> SQL &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=c" height="28"/> C
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=python" height="22"/>
+    <span style="margin-left:6px;">Python</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=javascript" height="22"/>
+    <span style="margin-left:6px;">JavaScript</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=mysql" height="22"/>
+    <span style="margin-left:6px;">SQL</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=c" height="22"/>
+    <span style="margin-left:6px;">C</span>
+  </span>
 </p>
 
 ### Data / Machine Learning
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="28"/> Python &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="28"/> NumPy &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="28"/> Pandas &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="28"/> Scikit-learn
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="22"/>
+    <span style="margin-left:6px;">NumPy</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="22"/>
+    <span style="margin-left:6px;">Pandas</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="22"/>
+    <span style="margin-left:6px;">Scikit-learn</span>
+  </span>
 </p>
 
 ### BI / Analytics
 <p align="left">
-  <img src="https://img.shields.io/badge/Power%20BI-111111?style=flat&logo=powerbi&logoColor=F2C811" height="24"/> Power BI &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/DAX-111111?style=flat" height="24"/> DAX &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Power%20Query-111111?style=flat" height="24"/> Power Query
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://img.shields.io/badge/Power%20BI-black?style=flat&logo=powerbi&logoColor=F2C811" height="22"/>
+    <span style="margin-left:6px;">Power BI</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <span>DAX</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <span>Power Query</span>
+  </span>
 </p>
 
-### Automation / Web
+### Tools & Platforms
 <p align="left">
-  <img src="https://img.shields.io/badge/Selenium-111111?style=flat&logo=selenium&logoColor=43B02A" height="24"/> Selenium &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Flask-111111?style=flat&logo=flask&logoColor=white" height="24"/> Flask
-</p>
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=git" height="22"/>
+    <span style="margin-left:6px;">Git</span>
+  </span>
 
-### Tools / Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git" height="28"/> Git &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" height="28"/> GitHub &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" height="28"/> VS Code &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=sqlite" height="28"/> SQLite
-</p>
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=github" height="22"/>
+    <span style="margin-left:6px;">GitHub</span>
+  </span>
 
 ### Operating Systems
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux" height="28"/> Linux &nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=windows" height="28"/> Windows
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=linux" height="22"/>
+    <span style="margin-left:6px;">Linux</span>
+  </span>
+
+  <span style="display:inline-flex; align-items:center; background:#0d1117; border-radius:6px; padding:4px 8px; margin:4px;">
+    <img src="https://skillicons.dev/icons?i=windows" height="22"/>
+    <span style="margin-left:6px;">Windows</span>
+  </span>
 </p>
+
 
 ---
 
