@@ -1,16 +1,75 @@
-## Hi there 👋
+# Hi there, I’m Victor 👋
+### Python Developer · Data Analyst / Junior Data Scientist · Automation & Monitoring Builder
 
-<!--
-**TheNiceGuyo-0/TheNiceGuyo-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical data-driven systems—from scraping + ingestion pipelines to dashboards and ML-powered apps.
+My focus is clean, modular Python, strong SQL, and turning messy data/logs into actionable insight.
 
-Here are some ideas to get you started:
+- ⚡ Building automation tools and end-to-end data workflows (collect → clean → analyze → visualize)
+- 📊 Power BI dashboards with DAX + Power Query for decision-ready reporting
+- 🧠 ML projects (regression, preprocessing, evaluation) and lightweight apps
+- 🧩 Interested in monitoring/telemetry (Windows + Linux logs) and security-minded engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚧 Currently Building
+- **Cross-Platform Log & Crash Monitor (Windows/Linux)**  
+  Ingest Windows Event Logs + Linux system logs → normalize → store → dashboard for errors/crashes and trends.
+
+---
+
+## 🧰 Tech Stack
+
+### Languages
+![Python](https://skillicons.dev/icons?i=python)
+![SQL](https://skillicons.dev/icons?i=mysql)
+![JavaScript](https://skillicons.dev/icons?i=javascript)
+
+### Data / ML
+![Pandas](https://skillicons.dev/icons?i=python)
+![NumPy](https://skillicons.dev/icons?i=python)
+![Scikit-Learn](https://skillicons.dev/icons?i=python)
+
+### BI / Analytics
+![Power BI](https://img.shields.io/badge/Power%20BI-111111?style=for-the-badge&logo=powerbi&logoColor=F2C811)
+![DAX](https://img.shields.io/badge/DAX-111111?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power%20Query-111111?style=for-the-badge)
+
+### Automation / Web
+![Selenium](https://img.shields.io/badge/Selenium-111111?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![Flask](https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white)
+
+### Databases / Tools
+![SQLite](https://skillicons.dev/icons?i=sqlite)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+
+### OS
+![Linux](https://skillicons.dev/icons?i=linux)
+![Windows](https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=windows&logoColor=00A4EF)
+
+---
+
+## 📌 Featured Projects
+### 🛒 Amazon Product & Review Scraper (Selenium + Python)
+- Dynamic scraping engine with modular class-based architecture
+- Tracks price changes over time by appending new rows per scrape date
+
+### 💎 Diamond Price Prediction App (Python)
+- Regression model with preprocessing + real-time inference
+- Interactive UI for instant price estimation
+
+---
+
+## 🎓 Education
+- **B.Sc. Computer Science** — Ajayi Crowther University (GPA: 3.79)  
+  Final Project: *Security Model for MANET (Python + Network Simulation)*
+- **ALX Data Science Nanodegree** — In Progress (ML, Python, data analysis, AWS)
+- **ALX Cyber Security Nanodegree** — In Progress
+
+---
+
+## 🌐 Portfolio & Contact
+- Portfolio: https://theniceguyo-0.github.io
+- LinkedIn: https://www.linkedin.com/in/victor-oyewole-504751218/
+- Email: victor.oy17@gmail.com
