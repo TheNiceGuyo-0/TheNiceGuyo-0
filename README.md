@@ -20,34 +20,49 @@ My focus is clean, modular Python, strong SQL, and turning messy data/logs into 
 ## 🧰 Tech Stack
 
 ### Languages
-![Python](https://skillicons.dev/icons?i=python)
-![SQL](https://skillicons.dev/icons?i=mysql)
-![JavaScript](https://skillicons.dev/icons?i=javascript)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="40"/>
+  <img src="https://skillicons.dev/icons?i=mysql" height="40"/>
+  <img src="https://skillicons.dev/icons?i=javascript" height="40"/>
+  <img src="https://skillicons.dev/icons?i=c" height="40"/>
+</div>
 
 ### Data / Machine Learning
-<img src="https://skillicons.dev/icons?i=python" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40"/>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40"/>
+</div>
 
 ### BI / Analytics
-![Power BI](https://img.shields.io/badge/Power%20BI-111111?style=for-the-badge&logo=powerbi&logoColor=F2C811)
-![DAX](https://img.shields.io/badge/DAX-111111?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power%20Query-111111?style=for-the-badge)
+<div align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-111111?style=for-the-badge&logo=powerbi&logoColor=F2C811" height="40"/>
+  <img src="https://img.shields.io/badge/DAX-111111?style=for-the-badge" height="40"/>
+  <img src="https://img.shields.io/badge/Power%20Query-111111?style=for-the-badge" height="40"/>
+</div>
 
 ### Automation / Web
-![Selenium](https://img.shields.io/badge/Selenium-111111?style=for-the-badge&logo=selenium&logoColor=43B02A)
-![Flask](https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white)
+<div align="left">
+  <img src="https://img.shields.io/badge/Selenium-111111?style=for-the-badge&logo=selenium&logoColor=43B02A" height="40"/>
+  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Tkinter-111111?style=for-the-badge" height="40"/>
+</div>
 
 ### Databases / Tools
-![SQLite](https://skillicons.dev/icons?i=sqlite)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=sqlite" height="40"/>
+  <img src="https://skillicons.dev/icons?i=git" height="40"/>
+  <img src="https://skillicons.dev/icons?i=github" height="40"/>
+  <img src="https://skillicons.dev/icons?i=vscode" height="40"/>
+</div>
 
 ### OS
-![Linux](https://skillicons.dev/icons?i=linux)
-![Windows](https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=windows&logoColor=00A4EF)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=linux" height="40"/>
+  <img src="https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=windows&logoColor=00A4EF" height="40"/>
+</div>
+
 
 ---
 
