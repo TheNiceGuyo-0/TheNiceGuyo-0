@@ -11,9 +11,6 @@ I build practical systems that turn data into insight from data collection and p
 - **Cross-Platform Log & Crash Monitoring Tool**  
   Ingest Windows Event Logs + Linux system logs → normalize → store → analyze → dashboard trends.
 
-- **Player Behavior Analytics Dashboard**  
-  Analyze playtime, sessions, purchases, progression & user behavior trends.
-
 ---
 
 ## 🧰 Tech Stack
