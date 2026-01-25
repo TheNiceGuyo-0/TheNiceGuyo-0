@@ -2,7 +2,7 @@
 
 **Python Developer · Data & Analytics Engineer · Automation & Monitoring Builder**
 
-I build practical systems that turn data into insight — from data collection and processing to dashboards, ML workflows, and monitoring tools.
+I build practical systems that turn data into insight from data collection and processing to dashboards, ML workflows, and monitoring tools.
 
 ---
 
