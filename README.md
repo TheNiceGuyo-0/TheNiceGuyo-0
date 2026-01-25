@@ -24,10 +24,12 @@ My focus is clean, modular Python, strong SQL, and turning messy data/logs into 
 ![SQL](https://skillicons.dev/icons?i=mysql)
 ![JavaScript](https://skillicons.dev/icons?i=javascript)
 
-### Data / ML
-![Pandas](https://skillicons.dev/icons?i=python)
-![NumPy](https://skillicons.dev/icons?i=python)
-![Scikit-Learn](https://skillicons.dev/icons?i=python)
+### Data / Machine Learning
+![Python](https://skillicons.dev/icons?i=python)
+![NumPy](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)
+![Pandas](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)
+![Scikit-learn](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)
+
 
 ### BI / Analytics
 ![Power BI](https://img.shields.io/badge/Power%20BI-111111?style=for-the-badge&logo=powerbi&logoColor=F2C811)
