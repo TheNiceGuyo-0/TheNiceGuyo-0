@@ -46,6 +46,10 @@ I build practical systems that turn data into insight from data collection and p
 ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Windows](https://img.shields.io/badge/Windows-0D1117?style=for-the-badge&logo=windows&logoColor=00A4EF)
 
+### OTHERS
+![Blender](https://imgs.search.brave.com/buENEMhBhIS0V79QWvkpkwaxBeewtQRhqCVhGHV9bT4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIwLzA4/L0JsZW5kZXItTG9n/by01MDB4MzEzLmpw/Zw)
+![Adobe_Premier_Pro](https://imgs.search.brave.com/joEVcnpm7ra-7IoXSxk_tJIFrsTXtlxS8Xml6d5K310/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2VmLzZj/Lzg1L2VmNmM4NTdl/NzFkMjc0ZGEzNGYy/NGU0NzdjMzc5MmY4/LmpwZw)
+
 ---
 
 ## 🚀 Featured Projects
